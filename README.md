@@ -60,6 +60,12 @@ Para compilar el proyecto, asegúrate de tener instalado un compilador de C++ (c
 ```bash
 g++ -o plataforma program.cpp Plataforma.cpp LlibreE.cpp Classificacio.cpp Data.cpp PriorityQueue.cpp
 ```
+o a través del MakeFile:
+
+```bash
+make
+```
+
 
 Para ejecutarlo:
 
@@ -68,4 +74,3 @@ Para ejecutarlo:
 ```
 
 > **Nota:** Este proyecto fue desarrollado con fines académicos para demostrar el uso de **PRO1** en C++.
-```
